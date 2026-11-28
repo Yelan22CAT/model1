@@ -64,5 +64,5 @@ This directory contains employer-readable, public-safe work methods. These are *
 
 | [42 — Horizontal Decision Core + Vertical Expertise Packs](42-horizontal-decision-core-vertical-expertise-packs.md) | Use a generalist judgment core to route, constrain, reconcile and verify detachable domain expertise packs through a stable interface and Human Final. |
 
-**Publication boundary:** No identifiable private incident narratives, proprietary configurations, internal thresholds, sensitive sources or unrestricted execution logic. Each method requires separate domain validation before consequential use.
+| [43 — Temporal Point-in-Time Replay & Forecast Calibration](43-temporal-point-in-time-replay-forecast-calibration.md) | Lock forecasts to historical information boundaries, score against later reality, audit leakage, and keep prediction separate from action authority. |\n\n**Publication boundary:** No identifiable private incident narratives, proprietary configurations, internal thresholds, sensitive sources or unrestricted execution logic. Each method requires separate domain validation before consequential use.
 
