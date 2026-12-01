@@ -37,6 +37,16 @@ A useful review asks which observations are independently supported, what altern
 
 That last distinction matters because a convincing retrospective explanation is not evidence that the outcome was predictable in advance.
 
+## What was knowable at the time?
+
+A useful forecast review preserves the information boundary of the original decision. Record the question, time, available evidence, forecast horizon, and uncertainty before the outcome is known. Later information belongs in a separate record. It may explain the result but must not silently rewrite the original forecast.
+
+Consider a hypothetical project that has a stated 60 percent probability of meeting its delivery date. If the project is late, the forecast is not automatically unreasonable; a 40 percent chance of delay was already admitted. Equally, an on-time result does not establish that the stated probability was well calibrated. Across comparable forecasts, the observed frequencies and a preselected scoring method can help assess calibration. One outcome cannot establish superiority.
+
+A baseline derived from relevant historical evidence can be compared with a proposed contextual adjustment, provided both use the same information cutoff and target. Contextual judgment can be valuable, but its additional contribution must be tested rather than assumed. After the event, distinguish a missing input, an incorrect assumption, an unexpected change, ordinary uncertainty, and an unresolved cause. Do not turn a plausible retrospective story into a verified causal explanation.
+
+Forecast accuracy, probability calibration, and decision quality are separate questions. Even an accurate forecast does not necessarily justify a commitment given its costs, alternatives, or consequences.
+
 ## From explanation to accountable judgment
 
 A person can accept a factual claim while declining to act on it. They can recognize a genuine opportunity while acknowledging that the terms, timing, or exposure remain unsuitable or unknown.
