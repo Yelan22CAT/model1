@@ -85,6 +85,29 @@ Therefore:
 
 `Candidate Governance Green != Main Baseline Promotion`
 
+### 4a. The green PR #64 verifier still omitted normative-anchor verification
+
+After PR #64's green run, commit `32c50ce2f611eac1505d8e77d065fd01e92f11b3` changed `SPEC_v1.0-rc1.md` on the experimental branch by adding the surface-language contract.
+
+The protected baseline still anchors the earlier SPEC blob:
+
+- protected expected SPEC blob: `b351695d5b7c9435b8dc8e619d5b912ef5a763b0`;
+- current experimental SPEC blob: `0aa5cf18c078986d1a16c9b436e4ac5da83e7c09`.
+
+That commit produced:
+
+- Public Reproduction: passed;
+- prototype checks: passed;
+- Governance Verification run #33: failed.
+
+A 2026-12-06 replay of PR #64's exact verifier (`bridge-rc1-verification-execution-v9`) against the current historical experimental branch returned `"match": true` even while the SPEC blob remained mismatched. Code inspection explains why: the verifier fetched and checked the public workflow and listed public-evidence files, but did not fetch and compare all top-level normative anchors such as SPEC, COMPATIBILITY, and INVARIANTS.
+
+Therefore PR #64 improved evidence-file verification but was still incomplete:
+
+`Exact Evidence Blobs Checked != All Normative Anchors Checked`
+
+RC2 must verify every declared remote normative and evidence anchor by both GitHub blob ID and locally derived content blob ID.
+
 ### 5. The latest PR #22 split result is internally consistent
 
 At PR #22 head `846852fcb84554a7fa6c80c7ea52e0d81c9a3533` on 2026-10-20:
@@ -113,7 +136,7 @@ This is not contradictory. The implementation reproduced its own expected behavi
 2. Import only the minimum intended implementation snapshot.
 3. Version RC2 normative files, public-reproduction paths, workflow names, profiles, and digests explicitly.
 4. Keep implementation changes and protected baseline acceptance as separate reviewable changes.
-5. Verify exact remote evidence blobs, not only evidence filenames or command presence.
+5. Verify every exact remote normative and evidence blob, not only filenames, command presence, or a subset of anchors.
 6. Ensure any status check intended to be required is always emitted; avoid path-filter liveness deadlocks.
 7. Record clearly whether review is owner review, collaborator review, or independent-principal review.
 8. Do not claim independent approval when GitHub review count is zero.
