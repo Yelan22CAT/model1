@@ -56,7 +56,9 @@ This directory contains employer-readable, public-safe work methods. These are *
 
 | [37 — Learned-Signal Non-Promotion & Archived Bridge Regression Integrity](37-learned-signal-nonpromotion-bridge-regression-evidence.md) | Prevent model scores or typed statements from becoming authenticated facts or action rights; preserve source hashes, unsafe historical cases and timeout outcomes. |
 
-| [38 — Bidirectional Human–Automation Authority & Layered Assurance](38-bidirectional-human-automation-authority-layered-assurance.md) | Contain both human and automation error; make authority state-dependent and verify safety separately across design, build, operations and organization. |\n\n| [39 — Cross-Vertical Reinstantiation & Direct-Portability Boundary](39-cross-vertical-reinstantiation-direct-portability-boundary.md) | Reject direct portability across vertical domains; transfer the rebuild method, reconstruct target semantics, detect negative transfer, and require target-domain reality evidence. |
+| [38 — Bidirectional Human–Automation Authority & Layered Assurance](38-bidirectional-human-automation-authority-layered-assurance.md) | Contain both human and automation error; make authority state-dependent and verify safety separately across design, build, operations and organization. |
+
+| [39 — Cross-Vertical Reinstantiation & Direct-Portability Boundary](39-cross-vertical-reinstantiation-direct-portability-boundary.md) | Reject direct portability across vertical domains; transfer the rebuild method, reconstruct target semantics, detect negative transfer, and require target-domain reality evidence. |
 
 | [40 — Risk-Tiered Selective Openness & Capability–Control Scaling](40-risk-tiered-selective-openness-capability-control-scaling.md) | Replace binary open/closed release choices with risk-, reversibility-, monitoring-, containment- and evidence-gated access levels. |
 
@@ -64,5 +66,19 @@ This directory contains employer-readable, public-safe work methods. These are *
 
 | [42 — Horizontal Decision Core + Vertical Expertise Packs](42-horizontal-decision-core-vertical-expertise-packs.md) | Use a generalist judgment core to route, constrain, reconcile and verify detachable domain expertise packs through a stable interface and Human Final. |
 
-| [43 — Temporal Point-in-Time Replay & Forecast Calibration](43-temporal-point-in-time-replay-forecast-calibration.md) | Lock forecasts to historical information boundaries, score against later reality, audit leakage, and keep prediction separate from action authority. |\n\n| [44 — Governance Continuity Under Authority and Control Shifts](44-governance-continuity-effective-control.md) | Preserve handoff, access boundaries, decision history and recoverability when formal authority, effective control or governance ownership changes. |\n\n| [45 — Time-Series Foundation Models Under Point-in-Time Forecast Assurance](45-tsfm-point-in-time-forecast-assurance.md) | Use TSFM or simpler forecasters as replaceable specialists under temporal cutoffs, leakage audit, calibration, prospective validation and separate human authority. |\n\n| [46 — Outcome-Weighted AI Use & Minimum-Sufficient Compute](46-outcome-weighted-ai-use-minimum-sufficient-compute.md) | Judge AI use by task-fit, verified outcome and total review/complexity cost rather than token volume, agent count or premium-model usage. |\n\n| [47 — Recursive Improvement, Human Comprehension & Reality Calibration](47-recursive-improvement-human-comprehension-reality-calibration.md) | Hold consequential recursive promotion when human comprehension or independent reality verification cannot keep pace. |\n\n| [48 — Consequence-Bearing AI Work Acceptance Gates](48-consequence-bearing-ai-work-acceptance-gates.md) | Treat AI output as a candidate until semantic completeness, deterministic invariants, meaningful human review and reality feedback pass. |\n\n**Publication boundary:** No identifiable private incident narratives, proprietary configurations, internal thresholds, sensitive sources or unrestricted execution logic. Each method requires separate domain validation before consequential use.
+| [43 — Temporal Point-in-Time Replay & Forecast Calibration](43-temporal-point-in-time-replay-forecast-calibration.md) | Lock forecasts to historical information boundaries, score against later reality, audit leakage, and keep prediction separate from action authority. |
+
+| [44 — Governance Continuity Under Authority and Control Shifts](44-governance-continuity-effective-control.md) | Preserve handoff, access boundaries, decision history and recoverability when formal authority, effective control or governance ownership changes. |
+
+| [45 — Time-Series Foundation Models Under Point-in-Time Forecast Assurance](45-tsfm-point-in-time-forecast-assurance.md) | Use TSFM or simpler forecasters as replaceable specialists under temporal cutoffs, leakage audit, calibration, prospective validation and separate human authority. |
+
+| [46 — Outcome-Weighted AI Use & Minimum-Sufficient Compute](46-outcome-weighted-ai-use-minimum-sufficient-compute.md) | Judge AI use by task-fit, verified outcome and total review/complexity cost rather than token volume, agent count or premium-model usage. |
+
+| [47 — Recursive Improvement, Human Comprehension & Reality Calibration](47-recursive-improvement-human-comprehension-reality-calibration.md) | Hold consequential recursive promotion when human comprehension or independent reality verification cannot keep pace. |
+
+| [48 — Consequence-Bearing AI Work Acceptance Gates](48-consequence-bearing-ai-work-acceptance-gates.md) | Treat AI output as a candidate until semantic completeness, deterministic invariants, meaningful human review and reality feedback pass. |
+
+| [49 — Evidence-Bound Resume Tailoring & ATS Compatibility](49-evidence-bound-resume-tailoring-ats-compatibility.md) | Require claim provenance, parser-safe exports, scoped scoring, interview defensibility and human final approval. |
+
+**Publication boundary:** No identifiable private incident narratives, proprietary configurations, internal thresholds, sensitive sources or unrestricted execution logic. Each method requires separate domain validation before consequential use.
 
