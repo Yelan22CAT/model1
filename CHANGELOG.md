@@ -1,3 +1,21 @@
+# 2026-12-07 — Evidence-Bound Resume Tailoring & ATS Compatibility (Method 49)
+
+### Added
+
+- Added `methods/49-evidence-bound-resume-tailoring-ats-compatibility.md`.
+- Added an evidence-ledger-first workflow for AI-assisted resume and cover-letter tailoring.
+- Separated truth quality, parser compatibility, human readability and external hiring outcomes.
+- Added scoped score handling, dual-format extraction checks, verified-specificity cover letters and interview-defensibility review.
+
+### Boundaries
+
+- No vendor endorsement, universal ATS score, interview prediction or automatic submission claim.
+- No private screenshots, candidate identity, personal cases, proprietary thresholds or unrestricted execution logic published.
+- One-page formatting, acronym use and layout choices remain conditional on role, region and evidence.
+- Human Final remains required.
+
+---
+
 # 2026-11-27｜Agent data sovereignty, Human Catch-up and BER-G Full-Push
 
 ### Added
