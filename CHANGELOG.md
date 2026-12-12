@@ -1,3 +1,7 @@
+# 2026-12-11 — Cross-version continuity and recovery (Method 50)
+
+- Added a checkpoint recovery procedure and four acceptance examples for scoped decisions, identity conflicts, withdrawals and missing sources.
+
 # 2026-12-07 — Evidence-Bound Resume Tailoring & ATS Compatibility (Method 49)
 
 ### Added

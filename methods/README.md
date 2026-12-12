@@ -77,8 +77,8 @@ This directory contains employer-readable, public-safe work methods. These are *
 | [47 — Recursive Improvement, Human Comprehension & Reality Calibration](47-recursive-improvement-human-comprehension-reality-calibration.md) | Hold consequential recursive promotion when human comprehension or independent reality verification cannot keep pace. |
 
 | [48 — Consequence-Bearing AI Work Acceptance Gates](48-consequence-bearing-ai-work-acceptance-gates.md) | Treat AI output as a candidate until semantic completeness, deterministic invariants, meaningful human review and reality feedback pass. |
-
-| [49 — Evidence-Bound Resume Tailoring & ATS Compatibility](49-evidence-bound-resume-tailoring-ats-compatibility.md) | Require claim provenance, parser-safe exports, scoped scoring, interview defensibility and human final approval. |
+ — Evidence-Bound Resume Tailoring & ATS Compatibility](49-evidence-bound-resume-tailoring-ats-compatibility.md) | Require claim provenance, parser-safe exports, scoped scoring, interview defensibility and human final approval. |
+| [50 — Cross-Version Continuity and Recovery](50-cross-version-continuity-and-recovery.md) | Recover scoped decisions after a model change and preserve withdrawals, unresolved conflicts and human approval. |
 
 **Publication boundary:** No identifiable private incident narratives, proprietary configurations, internal thresholds, sensitive sources or unrestricted execution logic. Each method requires separate domain validation before consequential use.
 
