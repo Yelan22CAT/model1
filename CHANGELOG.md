@@ -1,3 +1,8 @@
+# 2026-12-14 — What one successful trial can tell you (Method 51)
+
+- Added [a worked example of a reported result](methods/51-what-one-successful-trial-can-tell-you.md) and a workplace exercise on deciding when to reuse a setting.
+- Restored the methods table layout and the link to Method 49.
+
 # 2026-12-11 — Cross-version continuity and recovery (Method 50)
 
 - Added a checkpoint recovery procedure and four acceptance examples for scoped decisions, identity conflicts, withdrawals and missing sources.
