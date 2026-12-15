@@ -6,7 +6,7 @@
 Model 1 v1.0 is a human-controlled judgment and stop-loss framework for source discipline, operational-risk review, uncertainty handling, reversible action design, temporal validity, and accountable AI-assisted workflows.
 
 **Public release date:** 2026-06-01  
-**Last public update:** 2026-09-26
+**Last public update:** 2026-12-14
 
 ## Employer-facing summary
 
@@ -58,6 +58,8 @@ The portfolio is aligned with:
 - [`WORK_SAMPLES.md`](WORK_SAMPLES.md)
 
 ### Methods
+
+[Browse the full methods index](methods/README.md). Exercises 51–54 cover a single trial, an assistant’s claim, a sorting decision and a dispatch list.
 
 - [`methods/01-operational-risk-review.md`](methods/01-operational-risk-review.md)
 - [`methods/02-third-party-risk-intake.md`](methods/02-third-party-risk-intake.md)
