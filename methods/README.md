@@ -54,6 +54,9 @@ This directory contains employer-readable, public-safe work methods. These are *
 | [49 — Evidence-Bound Resume Tailoring & ATS Compatibility](49-evidence-bound-resume-tailoring-ats-compatibility.md) | Require claim provenance, parser-safe exports, scoped scoring, interview defensibility and human final approval. |
 | [50 — Cross-Version Continuity and Recovery](50-cross-version-continuity-and-recovery.md) | Recover scoped decisions after a model change and preserve withdrawals, unresolved conflicts and human approval. |
 | [51 — What One Successful Trial Can Tell You](51-what-one-successful-trial-can-tell-you.md) | Decide what a reported result supports, which settings remain untested and whether advice arrived in time to influence the outcome. |
+| [52 — How to Check an Assistant’s Self-Report](52-checking-an-assistants-self-report.md) | Check a claim about collection hours and see when a missing detail warrants a question. |
+| [53 — Which Signal Changed the Decision?](53-testing-the-deciding-signal.md) | Use four envelopes to distinguish a response to destination labels from a response to paper colour. |
+| [54 — When Matching Totals Hide Mistakes](54-when-matching-totals-hide-mistakes.md) | Match quantities to original requests and test whether the comparison catches a swap. |
 
 **Publication boundary:** No identifiable private incident narratives, proprietary configurations, internal thresholds, sensitive sources or unrestricted execution logic. Each method requires separate domain validation before consequential use.
 

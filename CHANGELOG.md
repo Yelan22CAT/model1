@@ -1,3 +1,9 @@
+# 2026-12-14 — Checking claims, decisions and records (Methods 52–54)
+
+- [Check an assistant’s claim](methods/52-checking-an-assistants-self-report.md) against the right schedule and see how it handles a missing exception.
+- [Test a sorting decision](methods/53-testing-the-deciding-signal.md) by changing a destination label and an irrelevant detail separately.
+- [Find a mistake hidden by matching totals](methods/54-when-matching-totals-hide-mistakes.md) and check the reference used to grade the result.
+
 # 2026-12-14 — What one successful trial can tell you (Method 51)
 
 - Added [a worked example of a reported result](methods/51-what-one-successful-trial-can-tell-you.md) and a workplace exercise on deciding when to reuse a setting.
