@@ -57,6 +57,7 @@ This directory contains employer-readable, public-safe work methods. These are *
 | [52 — How to Check an Assistant’s Self-Report](52-checking-an-assistants-self-report.md) | Check a claim about collection hours and see when a missing detail warrants a question. |
 | [53 — Which Signal Changed the Decision?](53-testing-the-deciding-signal.md) | Use four envelopes to distinguish a response to destination labels from a response to paper colour. |
 | [54 — When Matching Totals Hide Mistakes](54-when-matching-totals-hide-mistakes.md) | Match quantities to original requests and test whether the comparison catches a swap. |
+| [55 — Specification–Proof–Reality Chain Gate](55-specification-proof-reality-chain-gate.md) | Separate human intent, formal specification, checked implementation and observed reality; carry proof scope, trusted-base gaps and revocation through handoff. |
 
 **Publication boundary:** No identifiable private incident narratives, proprietary configurations, internal thresholds, sensitive sources or unrestricted execution logic. Each method requires separate domain validation before consequential use.
 
