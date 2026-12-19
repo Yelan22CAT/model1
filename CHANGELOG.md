@@ -1,3 +1,21 @@
+# 2026-12-19 — Specification–Proof–Reality Chain Gate (Method 55)
+
+### Added
+
+- Added [Method 55](methods/55-specification-proof-reality-chain-gate.md).
+- Separated three independently fallible links: human intent to approved specification, approved specification to checked implementation, and checked implementation to observed real-world effect.
+- Added independent proof checking, explicit trusted-base disclosure, artifact binding, proof-carrying handoff, reality acceptance and change-triggered revalidation.
+- Applied risk-proportional formalization rather than requiring formal proof for every low-consequence task.
+
+### Boundaries
+
+- Method-level **Full-Push / Not Frozen** only; no Rattle code was imported and no formal guarantee was inherited.
+- No production proof engine, official Bridge grammar, parser, model-weight change, autonomous authority or zero-hallucination claim.
+- Formal validity does not establish correct human intent, correct deployment or real-world goal satisfaction.
+- Human Final and separate reality validation remain required for consequential use.
+
+---
+
 # 2026-12-14 — Checking claims, decisions and records (Methods 52–54)
 
 - [Check an assistant’s claim](methods/52-checking-an-assistants-self-report.md) against the right schedule and see how it handles a missing exception.
