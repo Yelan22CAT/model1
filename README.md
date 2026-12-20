@@ -6,7 +6,7 @@
 Model 1 v1.0 is a human-controlled judgment and stop-loss framework for source discipline, operational-risk review, uncertainty handling, reversible action design, temporal validity, and accountable AI-assisted workflows.
 
 **Public release date:** 2026-06-01  
-**Last public update:** 2026-12-14
+**Last public update:** 2026-12-19
 
 ## Employer-facing summary
 
@@ -109,6 +109,8 @@ The canonical Model 1 v1.0 core remains a pre-execution human judgment layer. A 
 - [`safety/COMPREHENSION_DEBT.md`](safety/COMPREHENSION_DEBT.md) — a qualitative description of unresolved human-understanding debt;
 - [`safety/THREAT_MODEL.md`](safety/THREAT_MODEL.md) — explicit limits and bypass questions;
 - [`safety/DESIGN_PRINCIPLES.md`](safety/DESIGN_PRINCIPLES.md) — compact public design rules;
+- [`safety/NIGHTWATCH_ACTION_FIREWALL.md`](safety/NIGHTWATCH_ACTION_FIREWALL.md) — independent action firewall, short-lived capability leases, effect budgets and machine-speed circuit breaking for consequential AI-agent actions;
+- [`safety/NIGHTWATCH_PUBLIC.bridge`](safety/NIGHTWATCH_PUBLIC.bridge) — public-safe Bridge research notation for the same control boundary;
 - [`safety/README.md`](safety/README.md) — directory overview.
 
 The related [data-lifecycle privacy review method](methods/05-ai-data-lifecycle-privacy-review.md) separates repository visibility, connector grants, provider processing/training/retention and publication permission. It cites a dated Canadian regulatory report about earlier ChatGPT models and does not claim that any individual account or current product has been audited.

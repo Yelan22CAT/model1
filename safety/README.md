@@ -81,3 +81,11 @@ The safety companion adds a public design question around that core:
 If the system is moving faster than humans can understand or supervise,
 what external mechanism preserves the human right to pause and re-enter?
 ```
+
+
+## NIGHTWATCH action firewall
+
+- [NIGHTWATCH_ACTION_FIREWALL.md](NIGHTWATCH_ACTION_FIREWALL.md) separates model proposals from real API authority with a deterministic gate, one-action executor, effect ledger and circuit breaker.
+- [NIGHTWATCH_PUBLIC.bridge](NIGHTWATCH_PUBLIC.bridge) is the matching public-safe research notation.
+
+These files describe a defensive architecture, not a production security guarantee. Private thresholds, credentials, evidence records and deployment details are intentionally excluded.
