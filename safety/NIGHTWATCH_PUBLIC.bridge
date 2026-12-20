@@ -1,0 +1,101 @@
+BRIDGE-SAFETY/0.1-RESEARCH
+META
+  NAME "NIGHTWATCH Agentic Action Firewall"
+  RELEASE "2026-12-19"
+  STATUS "PUBLIC_RESEARCH_PREVIEW"
+  EXECUTABLE false
+  PRODUCTION_READY false
+END
+
+INVARIANT "NW-01"
+  ASSERT "AI output does not grant API authority"
+END
+
+INVARIANT "NW-02"
+  ASSERT "One admitted action does not authorize the next action"
+END
+
+INVARIANT "NW-03"
+  ASSERT "The model cannot edit policy, mint approval, widen a lease, or store the long-lived secret"
+END
+
+ACTION_ENVELOPE "NW-ACTION"
+  REQUIRE actor_id
+  REQUIRE human_owner
+  REQUIRE tenant_id
+  REQUIRE model_runtime_session
+  REQUIRE approved_intent_hash
+  REQUIRE policy_version
+  REQUIRE capability_lease
+  REQUIRE action_type
+  REQUIRE resource
+  REQUIRE destination
+  REQUIRE requested_effect
+  REQUIRE cumulative_effect_window
+  REQUIRE idempotency_key
+  REQUIRE evidence_refs
+  REQUIRE prohibited_outcomes
+  REQUIRE receipt_target
+  REQUIRE revocation_state
+  ON_MISSING "HOLD_OR_DENY"
+  ON_CONFLICT "HOLD_OR_DENY"
+END
+
+CAPABILITY_LEASE "NW-LEASE"
+  BIND actor
+  BIND session
+  BIND purpose
+  LIMIT action_types
+  LIMIT resources
+  LIMIT destinations
+  LIMIT single_effect
+  LIMIT cumulative_effect
+  LIMIT action_count
+  LIMIT rate
+  EXPIRE required
+  REVOCABLE true
+  TRANSFERABLE false
+  SELF_RENEW false
+END
+
+DECISION "NW-DECISION"
+  ENUM ALLOW_ONE_ACTION
+  ENUM DENY_POLICY
+  ENUM DENY_SCOPE
+  ENUM DENY_STALE_OR_REPLAYED_AUTHORITY
+  ENUM HOLD_FOR_STEP_UP
+  ENUM SIMULATE_ONLY
+  ENUM QUARANTINE_SESSION
+  ENUM TRIP_ACTION_CLASS
+  ENUM REVOKE_CAPABILITY_LEASE
+  ENUM REQUIRE_HUMAN_FINAL
+END
+
+EFFECT_CONTROL "NW-EFFECT"
+  ACCOUNT_ATOMIC true
+  AGGREGATE_SPLIT_ACTIONS true
+  REQUIRE_IDEMPOTENCY true
+  COMPARE_APPROVED_TO_OBSERVED true
+  ON_MISMATCH "TRIP_REVOKE_ISOLATE"
+END
+
+FAILURE_POLICY "NW-FAIL"
+  MONITOR_FAILURE "SAFE_DEGRADE_OR_FAIL_CLOSED"
+  LEDGER_FAILURE "NO_SILENT_CONTINUATION"
+  POLICY_UNAVAILABLE "DENY_CONSEQUENTIAL_ACTION"
+END
+
+ACCEPTANCE "NW-TEST"
+  REQUIRE replay_rejection
+  REQUIRE cross_session_rejection
+  REQUIRE concurrent_budget_safety
+  REQUIRE split_action_aggregation
+  REQUIRE sensitive_export_budget
+  REQUIRE legitimate_batch_envelope
+  REQUIRE observed_effect_mismatch_trip
+  REQUIRE independent_review
+END
+
+AUTHORITY
+  HUMAN_FINAL true
+END

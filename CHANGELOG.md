@@ -1,3 +1,11 @@
+# 2026-12-19 — NIGHTWATCH agentic action firewall public companion
+
+- Added `safety/NIGHTWATCH_ACTION_FIREWALL.md`: a public-safe defensive architecture that separates AI proposals from consequential API authority.
+- Added `safety/NIGHTWATCH_PUBLIC.bridge`: non-executable research notation for typed action envelopes, capability leases, effect budgets, one-action admission and circuit breaking.
+- Updated the public safety index and root discovery path.
+- This is a research preview, not a production claim or independent security certification. No private thresholds, credentials, evidence records or offensive procedures are published.
+- Google Drive was not updated.
+
 # 2026-12-19 — Specification–Proof–Reality Chain Gate (Method 55)
 
 ### Added
