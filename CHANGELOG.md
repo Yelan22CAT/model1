@@ -1,3 +1,10 @@
+# 2026-12-21 — Portable plain-text recovery capsule (Method 57)
+
+- Added `methods/57-portable-plain-text-recovery-capsule.md`: a public-safe method for preserving operational rules, lifecycle states, trace manifests and hash-verified backup receipts.
+- Kept private people, archive identifiers, backup URLs, internal manifests, thresholds and unrestricted execution logic out of the public repository.
+- The private repository retains the complete portable core, 812-item trace manifest, event-triggered TXT/Drive rule and execution receipt.
+- This is a recovery pattern, not complete transcript recovery, production certification, autonomous authority or a foundation-model memory/weight update.
+
 # 2026-12-20 — Zhuangzi-inspired structural constraints (Method 56)
 
 - Added `methods/56-zhuangzi-bridge-structural-constraints.md`: a public-safe interface for twelve structural reasoning checks and six protective counter-tensions.

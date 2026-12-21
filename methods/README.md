@@ -59,6 +59,7 @@ This directory contains employer-readable, public-safe work methods. These are *
 | [54 — When Matching Totals Hide Mistakes](54-when-matching-totals-hide-mistakes.md) | Match quantities to original requests and test whether the comparison catches a swap. |
 | [55 — Specification–Proof–Reality Chain Gate](55-specification-proof-reality-chain-gate.md) | Separate human intent, formal specification, checked implementation and observed reality; carry proof scope, trusted-base gaps and revocation through handoff. |
 | [56 — Zhuangzi-Inspired Structural Constraints for AI Reasoning](56-zhuangzi-bridge-structural-constraints.md) | Keep frame, label, state, unknowns, action authority and protective counter-tensions explicit in reviewable reasoning records. |
+| [57 — Portable Plain-Text Recovery Capsule](57-portable-plain-text-recovery-capsule.md) | Preserve project rules, lifecycle states and recovery traces in a screened UTF-8 capsule with hash-verified private archives. |
 
 **Publication boundary:** No identifiable private incident narratives, proprietary configurations, internal thresholds, sensitive sources or unrestricted execution logic. Each method requires separate domain validation before consequential use.
 
