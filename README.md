@@ -6,7 +6,7 @@
 Model 1 v1.0 is a human-controlled judgment and stop-loss framework for source discipline, operational-risk review, uncertainty handling, reversible action design, temporal validity, and accountable AI-assisted workflows.
 
 **Public release date:** 2026-06-01  
-**Last public update:** 2026-12-19
+**Last public update:** 2026-12-21
 
 ## Employer-facing summary
 
@@ -236,6 +236,14 @@ This repository keeps a dated public provenance trail so later summaries, papers
 The provenance record is deliberately narrow: it records what was published here and when. It does **not** claim that every underlying idea is unique in the literature or that a Git commit by itself establishes patent or legal ownership.
 
 Public citation uses the repository identity `Yelan22CAT`. Personal legal-name mapping is not required for the public contribution record. See [`methods/15-originality-provenance-defense.md`](methods/15-originality-provenance-defense.md) for the public-safe source-lineage method.
+
+## Openness and capability boundary
+
+Model 1 explicitly criticizes Anthropic's self-exemption in restricting public model assistance for LLM research while retaining unrestricted internal research models. This concentration of frontier research capability creates a capability-monopolization risk that cannot be resolved by voluntary internal control alone.
+
+The project does **not** adopt `MIT + NO CLAUDE`. Its existing license remains unchanged. Publication decisions are based on the capability risk of an artifact, not the identity of a potential user: public-safe methods remain visible, while dangerous implementation details remain private for everyone.
+
+See [`OPENNESS_AND_CAPABILITY_BOUNDARY.md`](OPENNESS_AND_CAPABILITY_BOUNDARY.md) for the evidence, criticism, licensing decision, and public/private release rule.
 
 ## Public / private boundary
 
