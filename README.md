@@ -243,7 +243,9 @@ Model 1 explicitly criticizes Anthropic's self-exemption in restricting public m
 
 The project does **not** adopt `MIT + NO CLAUDE`. Its existing license remains unchanged. Publication decisions are based on the capability risk of an artifact, not the identity of a potential user: public-safe methods remain visible, while dangerous implementation details remain private for everyone.
 
-See [`OPENNESS_AND_CAPABILITY_BOUNDARY.md`](OPENNESS_AND_CAPABILITY_BOUNDARY.md) for the evidence, criticism, licensing decision, and public/private release rule.
+The purpose is positive and bounded: publish public-safe tools where they may improve judgment, preserve human control, protect life, and support human and ecological well-being; withhold high-risk capability to reduce its use in killing, coercion, exploitation, environmental harm, or uncontrolled execution. This is a statement of intent, not a claim of proven impact.
+
+See [`OPENNESS_AND_CAPABILITY_BOUNDARY.md`](OPENNESS_AND_CAPABILITY_BOUNDARY.md) for the evidence, criticism, author-purpose statement, licensing decision, and public/private release rule.
 
 ## Public / private boundary
 
