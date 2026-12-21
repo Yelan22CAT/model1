@@ -64,7 +64,21 @@ It remains publicly visible and source-available under its existing non-commerci
 
 No part of this statement grants additional commercial, training, redistribution, patent, or private-access rights beyond the existing terms.
 
-## 5. Publication is determined by capability risk, not identity
+## 5. Author's purpose: publish to help, withhold to prevent harm
+
+The purpose of publishing the public-safe parts of this work is affirmative: to make bounded tools and methods available where they may improve judgment, preserve human control, reduce avoidable harm, protect life, support responsible social progress, and contribute to human and ecological well-being.
+
+The purpose of keeping other parts private is protective rather than exclusionary. High-risk capability is withheld so that this work is less likely to become an instrument for killing, coercion, oppression, manipulation, exploitation, environmental damage, or uncontrolled execution.
+
+The maintainer's enduring intent can be stated plainly:
+
+> I do not want my work to take life. Within the limits of my ability, I want it to help preserve life, improve human judgment, advance society responsibly, and protect the living world we share.
+
+The maintainer may remain publicly pseudonymous. A legal-name disclosure is not required for the purpose to be sincere or for the public artifacts to be reviewed. Accountability should come from dated records, source traceability, explicit boundaries, reproducible evidence, correction, and observed effects—not from public celebrity or identity claims.
+
+This section records purpose and release intent. It does **not** claim that the project has already saved lives, influenced any specific unnamed project, guaranteed social progress, or produced environmental benefit. Reports that others may have borrowed or independently used similar ideas remain unverified unless supported by public, traceable evidence.
+
+## 6. Publication is determined by capability risk, not identity
 
 The governing rule is:
 
@@ -80,7 +94,7 @@ The same publication boundary applies to Anthropic, OpenAI, Meta, independent re
 
 This is not unconditional disclosure. If an artifact is too dangerous to release universally, the correct default is not to publish it and then maintain a list of disfavored users. The correct default is to keep the dangerous capability private until a risk-appropriate release path exists.
 
-## 6. PRE-STOP example
+## 7. PRE-STOP example
 
 The PRE-STOP / Human Catch-up design illustrates the boundary.
 
@@ -104,7 +118,7 @@ Private material may include:
 
 The public layer can be inspected and discussed by everyone. The dangerous layer is not selectively withheld from one disliked company; it is withheld because releasing it would expand harmful capability.
 
-## 7. Three separate decisions
+## 8. Three separate decisions
 
 Licensing, publication, and collaboration must not be collapsed into one emotional decision.
 
@@ -121,7 +135,7 @@ Who receives private access, support, partnership, or unpublished material?
 
 The public terms should remain stable and non-retaliatory. The risk boundary should be evidence-based and actor-neutral. Private trust and collaboration may remain selective without being encoded as a company blacklist in the public license.
 
-## 8. Final position
+## 9. Final position
 
 This project therefore holds both positions at once:
 
