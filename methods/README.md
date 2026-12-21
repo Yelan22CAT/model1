@@ -58,6 +58,7 @@ This directory contains employer-readable, public-safe work methods. These are *
 | [53 — Which Signal Changed the Decision?](53-testing-the-deciding-signal.md) | Use four envelopes to distinguish a response to destination labels from a response to paper colour. |
 | [54 — When Matching Totals Hide Mistakes](54-when-matching-totals-hide-mistakes.md) | Match quantities to original requests and test whether the comparison catches a swap. |
 | [55 — Specification–Proof–Reality Chain Gate](55-specification-proof-reality-chain-gate.md) | Separate human intent, formal specification, checked implementation and observed reality; carry proof scope, trusted-base gaps and revocation through handoff. |
+| [56 — Zhuangzi-Inspired Structural Constraints for AI Reasoning](56-zhuangzi-bridge-structural-constraints.md) | Keep frame, label, state, unknowns, action authority and protective counter-tensions explicit in reviewable reasoning records. |
 
 **Publication boundary:** No identifiable private incident narratives, proprietary configurations, internal thresholds, sensitive sources or unrestricted execution logic. Each method requires separate domain validation before consequential use.
 

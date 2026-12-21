@@ -1,3 +1,11 @@
+# 2026-12-20 — Zhuangzi-inspired structural constraints (Method 56)
+
+- Added `methods/56-zhuangzi-bridge-structural-constraints.md`: a public-safe interface for twelve structural reasoning checks and six protective counter-tensions.
+- Added the method to the public methods index.
+- Kept the executable parser, migration fixtures, internal corpus, tests and receipts in the private repository.
+- This is a research preview, not whole-book ingestion, formal proof, production certification or autonomous-action authority.
+- Google Drive was not updated.
+
 # 2026-12-19 — NIGHTWATCH agentic action firewall public companion
 
 - Added `safety/NIGHTWATCH_ACTION_FIREWALL.md`: a public-safe defensive architecture that separates AI proposals from consequential API authority.
