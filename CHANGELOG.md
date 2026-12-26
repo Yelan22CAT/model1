@@ -1,3 +1,7 @@
+# 2026-12-26 — Human-readable decisions and resource efficiency (Method 72)
+
+- Published [four design principles](methods/72-human-readable-decisions-and-resource-efficiency.md) for preserving meaning and human control while evaluating resource use.
+
 # 2026-12-26 — Independent verification and human judgment (Method 71)
 
 - Added a [worked quote comparison](methods/71-independent-verification-and-human-judgment.md) where a missing unit reverses the recommendation.
