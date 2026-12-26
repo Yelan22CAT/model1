@@ -61,5 +61,14 @@ This directory contains employer-readable, public-safe work methods. These are *
 | [56 — Zhuangzi-Inspired Structural Constraints for AI Reasoning](56-zhuangzi-bridge-structural-constraints.md) | Keep frame, label, state, unknowns, action authority and protective counter-tensions explicit in reviewable reasoning records. |
 | [57 — Portable Plain-Text Recovery Capsule](57-portable-plain-text-recovery-capsule.md) | Preserve project rules, lifecycle states and recovery traces in a screened UTF-8 capsule with hash-verified private archives. |
 
+| [58 — Assurance Boundary and Operational Liveness](58-rattle-assurance-boundary-and-liveness.md) | Downgrade assurance at unmodeled boundaries; separate source observations, impact, benchmarks and intent. |
+| [59 — Tree Models as Advisory Components](59-tree-models-as-advisory-components.md) | Evaluate local predictive models without promoting scores to evidence or authority. |
+| [60 — Intent-to-Action Query Alignment](60-intent-action-query-alignment.md) | Match training and deployment questions; keep action proposals distinct from physical acceptance. |
+| [61 — External Method Provenance and Teaching Gate](61-external-method-provenance-and-teaching.md) | Preserve attribution, understanding, adaptation delta, evidence and publication rights. |
+| [62 — Embodied Candidate Handoff](62-embodied-candidate-handoff.md) | Bind candidate transitions to explicit state and assumptions while keeping control independent. |
+| [63 — Entity Registry, Query Projection, and Freshness](63-entity-registry-query-projection.md) | Trace entities and conflicts to source, check registry staleness and produce revocable answers. |
+| [64 — Structured Output, Authority, and Recovery](64-structured-output-boundary-contract.md) | Separate typed proposals, controller grants and observed execution results. |
+| [65 — Engineering Language, Feedback, and Dual Review](65-engineering-language-feedback-review.md) | Align terminology and observable tests; review standards and requested behavior separately. |
+
 **Publication boundary:** No identifiable private incident narratives, proprietary configurations, internal thresholds, sensitive sources or unrestricted execution logic. Each method requires separate domain validation before consequential use.
 

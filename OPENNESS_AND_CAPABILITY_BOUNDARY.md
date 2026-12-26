@@ -1,6 +1,6 @@
 # Openness, Capability Boundaries, and the Anthropic Self-Exemption
 
-**Project position date:** 2026-12-21  
+**Project position date:** 2026-12-21; addendum 2026-12-25  
 **Repository:** `Yelan22CAT/model1`  
 **Scope:** publication, licensing, and capability-risk boundary
 
@@ -135,7 +135,27 @@ Who receives private access, support, partnership, or unpublished material?
 
 The public terms should remain stable and non-retaliatory. The risk boundary should be evidence-based and actor-neutral. Private trust and collaboration may remain selective without being encoded as a company blacklist in the public license.
 
-## 9. Final position
+## 9. Risk parity, independent review, and public cost
+
+A useful analogy comes from the Seventh Circuit's [2016 taxi and transportation-network-provider decision](https://www.govinfo.gov/content/pkg/USCOURTS-ca7-16-02980/pdf/USCOURTS-ca7-16-02980-0.pdf). The court rejected a claimed entitlement to protection from new competition and explained why two services can face different rules when their risks and operating conditions differ. This is a narrow U.S. constitutional decision about Chicago transportation. It does **not** decide AI law, prescribe Shanghai transport rules, or establish that app ratings eliminate passenger-safety risks.
+
+The transferable question is: **which control addresses which demonstrated harm, and who bears the cost of an exception?** A universal baseline should apply to materially comparable risks, including when the actor is the developer itself. Additional restrictions may be justified for capabilities with materially different misuse, irreversibility, scale, or monitoring limits, but the reason, evidence, and review path should be stated.
+
+| Governance test | Public expectation |
+| --- | --- |
+| Same-risk baseline | Comparable dangerous capabilities face comparable safety obligations whether held internally, published openly, or offered through a closed API. Internal ownership is not itself a safety exemption. |
+| Differential rule | Explain the specific risk mechanism and why a narrower control is insufficient. Reassess as evidence and deployment conditions change. |
+| Independent check | Allow meaningful outside evaluation, incident reporting, appeal or challenge, and correction without making the controlling company its sole judge. |
+| Public-cost check | Account for researcher access, competition, user benefit, safety externalities, access delays and concentration; do not count only the incumbent's costs. |
+| Release choice | Publish bounded, reviewable methods; restrict dangerous capability when necessary; protect private trust anchors and operational details for everyone. |
+
+This is a proposed governance principle, **not** a claim that all actors should receive identical model weights or unrestricted assistance. A closed deployment can be appropriate; so can a public method. Both require evidence that their respective controls work. Selective restrictions should have a documented scope, sunset or reassessment trigger, and a route to contest the evidence and exceptions. Anticipated benefit or safety cannot be established by company assertion alone.
+
+The [Shanghai transport authority's early post-rule observations](https://jtw.sh.gov.cn/xwfb2/20261224/9c90c86e63df419196cb609b75e24fdc.html) are a reminder to measure access and price effects as well as formal compliance. Those first days do not establish permanent causation or a universal policy answer. For AI, the [European Commission's general-purpose AI model guidance](https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers) provides a different example of obligations that are sensitive to systemic risk, including for otherwise open releases. It is a regulatory reference, not a claim that this repository is legally classified under that regime.
+
+The present criticism of Anthropic is therefore specific: its announced external restrictions coupled with an internal exception warrant evidence, independent scrutiny, and a credible path for review. This statement does not assert that a named executive intended monopoly or that the technical limits in an unrelated language project were deliberately designed to obstruct external researchers.
+
+## 10. Final position
 
 This project therefore holds both positions at once:
 
