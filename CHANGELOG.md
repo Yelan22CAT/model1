@@ -1,3 +1,9 @@
+# 2026-12-26 — Procedural visual state contract (Method 69)
+
+- Added a public-safe method for linking each generated instruction panel to a checked procedure, visible before/after state, local image checks and a real maker/beginner trial.
+- The full attributed source, prompt template and V1/V2/V3 teaching supplement remain private; independent plain-text backup is maintained separately.
+- This is a method-level Full-Push. No verified stitch counts, validated craft guide, model-weight update or production image pipeline is claimed.
+
 # 2026-12-26 — Zhuangzi Stage 2 archival supplement
 
 - Added the previously Library-only, method-level Zhuangzi Stage 2 audit boundary to public Method 56: a complete review packet can only be admitted for human review or rejected. It cannot execute.

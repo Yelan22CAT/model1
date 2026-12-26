@@ -72,6 +72,7 @@ This directory contains employer-readable, public-safe work methods. These are *
 | [66 — Backend Change and Release Acceptance](66-backend-change-release-acceptance.md) | Bind code, tests, review, release grant, and observed effects to one change. |
 | [67 — Progressive Guidance and Agentic Ship Gate](67-progressive-guidance-and-agentic-ship-gate.md) | Keep guidance navigable; check current evidence and permission at each ship step. |
 | [68 — Workflow Bottleneck and Process Retirement](68-workflow-bottleneck-and-process-retirement.md) | Measure the real queue and retire tasks or processes only with replacement controls and evidence. |
+| [69 — Procedural Visual State Contract](69-procedural-visual-state-contract.md) | Bind each generated operation panel to a verified source, one before/after transition, continuity checks and real user acceptance. |
 
 **Publication boundary:** No identifiable private incident narratives, proprietary configurations, internal thresholds, sensitive sources or unrestricted execution logic. Each method requires separate domain validation before consequential use.
 
