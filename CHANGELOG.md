@@ -1,3 +1,9 @@
+# 2026-12-26 — Methods 66–68 and private/Drive synchronization
+
+- Published three screened projections from earlier method-level Full-Push records: backend change and release acceptance, Kent C. Dodds-inspired progressive guidance and ship gate, and Fiona Fung-inspired workflow bottleneck review.
+- The private source cards, Bridge candidates, and current teaching snapshots are synchronized separately. The public pages preserve attribution and their untested status; no automatic merge, production deployment, hiring decision, or model-weight change follows.
+- A dated private Google Drive incremental backup holds the source text and receipt. No private entities, candidate Bridge syntax, internal thresholds, or operational credentials are included here.
+
 # 2026-12-25 — Risk parity position and Methods 58–65
 
 - Added a dated, source-linked risk-parity and independent-review addendum to `OPENNESS_AND_CAPABILITY_BOUNDARY.md`. It is a project position, not a new Model Root Full-Push or a claim that a transportation case decides AI law. The existing license, refusal of MITNC, and actor-neutral capability boundary remain unchanged.
