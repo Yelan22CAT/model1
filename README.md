@@ -6,7 +6,7 @@
 Model 1 v1.0 is a human-controlled judgment and stop-loss framework for source discipline, operational-risk review, uncertainty handling, reversible action design, temporal validity, and accountable AI-assisted workflows.
 
 **Public release date:** 2026-06-01  
-**Last public update:** 2026-12-21
+**Last public update:** 2026-12-25
 
 ## Employer-facing summary
 
@@ -59,7 +59,7 @@ The portfolio is aligned with:
 
 ### Methods
 
-[Browse the full methods index](methods/README.md). Exercises 51–54 cover a single trial, an assistant’s claim, a sorting decision and a dispatch list.
+[Browse the full methods index](methods/README.md). The latest methods, 58–65, cover assurance limits, local predictive models, external-method attribution, bounded embodied handoffs, entity freshness, structured-output authority, and engineering review.
 
 - [`methods/01-operational-risk-review.md`](methods/01-operational-risk-review.md)
 - [`methods/02-third-party-risk-intake.md`](methods/02-third-party-risk-intake.md)
@@ -245,7 +245,7 @@ The project does **not** adopt `MIT + NO CLAUDE`. Its existing license remains u
 
 The purpose is positive and bounded: publish public-safe tools where they may improve judgment, preserve human control, protect life, and support human and ecological well-being; withhold high-risk capability to reduce its use in killing, coercion, exploitation, environmental harm, or uncontrolled execution. This is a statement of intent, not a claim of proven impact.
 
-See [`OPENNESS_AND_CAPABILITY_BOUNDARY.md`](OPENNESS_AND_CAPABILITY_BOUNDARY.md) for the evidence, criticism, author-purpose statement, licensing decision, and public/private release rule.
+See [`OPENNESS_AND_CAPABILITY_BOUNDARY.md`](OPENNESS_AND_CAPABILITY_BOUNDARY.md) for the evidence, criticism, author-purpose statement, licensing decision, same-risk governance principle, and public/private release rule.
 
 ## Public / private boundary
 

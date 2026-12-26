@@ -1,3 +1,10 @@
+# 2026-12-25 — Risk parity position and Methods 58–65
+
+- Added a dated, source-linked risk-parity and independent-review addendum to `OPENNESS_AND_CAPABILITY_BOUNDARY.md`. It is a project position, not a new Model Root Full-Push or a claim that a transportation case decides AI law. The existing license, refusal of MITNC, and actor-neutral capability boundary remain unchanged.
+- Published eight screened method projections from previously authorized private Full-Push records: assurance boundary and liveness (58), advisory tree models (59), intent-to-action query alignment (60), external-method provenance (61), embodied candidate handoff (62), entity freshness (63), structured-output authority (64), and engineering feedback/review (65).
+- Kept private people, raw case records, candidate Bridge syntax and code, trust anchors, operational thresholds, and unverified claims of outside intent or performance outside this repository.
+- These pages are governance/research methods, not deployed systems, model-weight changes, independent validation, new action grants, or production admissions. Human Final and existing holds remain.
+
 # 2026-12-21 — Portable plain-text recovery capsule (Method 57)
 
 - Added `methods/57-portable-plain-text-recovery-capsule.md`: a public-safe method for preserving operational rules, lifecycle states, trace manifests and hash-verified backup receipts.
