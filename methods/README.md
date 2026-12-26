@@ -74,6 +74,7 @@ This directory contains employer-readable, public-safe work methods. These are *
 | [69 — Procedural Visual State Contract](69-procedural-visual-state-contract.md) | Bind each generated operation panel to a verified source, one before/after transition, continuity checks and real user acceptance. |
 | [70 — Claim-Level Evidence Admission](70-claim-level-evidence-admission.md) | Check atomic claims against authorized pinned sources, entity, time, conflict and audience before a scoped answer or hold. |
 | [71 — Independent Verification and Human Judgment](71-independent-verification-and-human-judgment.md) | Choose an independent check, expose shared assumptions and leave consequential choices with the responsible person. |
+| [72 — Human-Readable Decisions and Resource Efficiency](72-human-readable-decisions-and-resource-efficiency.md) | Preserve meaning, human understanding and authority while measuring the full cost of a more efficient representation. |
 
 **Publication boundary:** No identifiable private incident narratives, proprietary configurations, internal thresholds, sensitive sources or unrestricted execution logic. Each method requires separate domain validation before consequential use.
 

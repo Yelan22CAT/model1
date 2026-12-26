@@ -59,7 +59,7 @@ The portfolio is aligned with:
 
 ### Methods
 
-[Browse the full methods index](methods/README.md). The latest examples show how to [check the evidence behind a claim](methods/70-claim-level-evidence-admission.md) and [choose a review that can catch a different error](methods/71-independent-verification-and-human-judgment.md).
+[Browse the full methods index](methods/README.md). Recent methods explain how to [check the evidence behind a claim](methods/70-claim-level-evidence-admission.md), [choose a review that can catch a different error](methods/71-independent-verification-and-human-judgment.md), and [keep a decision understandable when optimizing resource use](methods/72-human-readable-decisions-and-resource-efficiency.md).
 
 - [`methods/01-operational-risk-review.md`](methods/01-operational-risk-review.md)
 - [`methods/02-third-party-risk-intake.md`](methods/02-third-party-risk-intake.md)
