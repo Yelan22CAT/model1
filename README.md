@@ -6,7 +6,7 @@
 Model 1 v1.0 is a human-controlled judgment and stop-loss framework for source discipline, operational-risk review, uncertainty handling, reversible action design, temporal validity, and accountable AI-assisted workflows.
 
 **Public release date:** 2026-06-01  
-**Last public update:** 2026-12-25
+**Last public update:** 2026-12-26
 
 ## Employer-facing summary
 
@@ -59,7 +59,7 @@ The portfolio is aligned with:
 
 ### Methods
 
-[Browse the full methods index](methods/README.md). The latest methods, 58–65, cover assurance limits, local predictive models, external-method attribution, bounded embodied handoffs, entity freshness, structured-output authority, and engineering review.
+[Browse the full methods index](methods/README.md). The latest methods, 66–68, cover backend change acceptance, progressive engineering guidance and ship gates, and evidence-led workflow redesign.
 
 - [`methods/01-operational-risk-review.md`](methods/01-operational-risk-review.md)
 - [`methods/02-third-party-risk-intake.md`](methods/02-third-party-risk-intake.md)

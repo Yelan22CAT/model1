@@ -69,6 +69,9 @@ This directory contains employer-readable, public-safe work methods. These are *
 | [63 — Entity Registry, Query Projection, and Freshness](63-entity-registry-query-projection.md) | Trace entities and conflicts to source, check registry staleness and produce revocable answers. |
 | [64 — Structured Output, Authority, and Recovery](64-structured-output-boundary-contract.md) | Separate typed proposals, controller grants and observed execution results. |
 | [65 — Engineering Language, Feedback, and Dual Review](65-engineering-language-feedback-review.md) | Align terminology and observable tests; review standards and requested behavior separately. |
+| [66 — Backend Change and Release Acceptance](66-backend-change-release-acceptance.md) | Bind code, tests, review, release grant, and observed effects to one change. |
+| [67 — Progressive Guidance and Agentic Ship Gate](67-progressive-guidance-and-agentic-ship-gate.md) | Keep guidance navigable; check current evidence and permission at each ship step. |
+| [68 — Workflow Bottleneck and Process Retirement](68-workflow-bottleneck-and-process-retirement.md) | Measure the real queue and retire tasks or processes only with replacement controls and evidence. |
 
 **Publication boundary:** No identifiable private incident narratives, proprietary configurations, internal thresholds, sensitive sources or unrestricted execution logic. Each method requires separate domain validation before consequential use.
 
