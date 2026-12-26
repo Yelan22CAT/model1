@@ -1,3 +1,9 @@
+# 2026-12-26 — Claim-level evidence admission (Method 70)
+
+- Added a public-safe, source-scoped method for atomic claims, evidence pins, entity and time checks, conflict retention, privacy and abstention.
+- Adapted ideas with attribution to Self-RAG, FActScore, Promptflow groundedness, Guardrails and OpenAI Evals. No external code was copied.
+- Private method Full-Push is distinct from the unmerged local retrieval and Bridge candidates. A hand-labelled synthetic probe is not production validation; no automatic cross-chat hook is claimed.
+
 # 2026-12-26 — Procedural visual state contract (Method 69)
 
 - Added a public-safe method for linking each generated instruction panel to a checked procedure, visible before/after state, local image checks and a real maker/beginner trial.
