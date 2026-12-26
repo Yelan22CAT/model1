@@ -1,3 +1,8 @@
+# 2026-12-26 — Independent verification and human judgment (Method 71)
+
+- Added a [worked quote comparison](methods/71-independent-verification-and-human-judgment.md) where a missing unit reverses the recommendation.
+- Included a practical guide to checking original records, keeping unresolved conditions visible and counting both fixes and regressions.
+
 # 2026-12-26 — Claim-level evidence admission (Method 70)
 
 - Added a public-safe, source-scoped method for atomic claims, evidence pins, entity and time checks, conflict retention, privacy and abstention.

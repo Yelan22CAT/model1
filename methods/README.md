@@ -60,7 +60,6 @@ This directory contains employer-readable, public-safe work methods. These are *
 | [55 — Specification–Proof–Reality Chain Gate](55-specification-proof-reality-chain-gate.md) | Separate human intent, formal specification, checked implementation and observed reality; carry proof scope, trusted-base gaps and revocation through handoff. |
 | [56 — Zhuangzi-Inspired Structural Constraints for AI Reasoning](56-zhuangzi-bridge-structural-constraints.md) | Keep frame, referent, unknowns and counter-tensions explicit; Stage 2 admits only human review or rejects, never executes. |
 | [57 — Portable Plain-Text Recovery Capsule](57-portable-plain-text-recovery-capsule.md) | Preserve project rules, lifecycle states and recovery traces in a screened UTF-8 capsule with hash-verified private archives. |
-
 | [58 — Assurance Boundary and Operational Liveness](58-rattle-assurance-boundary-and-liveness.md) | Downgrade assurance at unmodeled boundaries; separate source observations, impact, benchmarks and intent. |
 | [59 — Tree Models as Advisory Components](59-tree-models-as-advisory-components.md) | Evaluate local predictive models without promoting scores to evidence or authority. |
 | [60 — Intent-to-Action Query Alignment](60-intent-action-query-alignment.md) | Match training and deployment questions; keep action proposals distinct from physical acceptance. |
@@ -73,8 +72,8 @@ This directory contains employer-readable, public-safe work methods. These are *
 | [67 — Progressive Guidance and Agentic Ship Gate](67-progressive-guidance-and-agentic-ship-gate.md) | Keep guidance navigable; check current evidence and permission at each ship step. |
 | [68 — Workflow Bottleneck and Process Retirement](68-workflow-bottleneck-and-process-retirement.md) | Measure the real queue and retire tasks or processes only with replacement controls and evidence. |
 | [69 — Procedural Visual State Contract](69-procedural-visual-state-contract.md) | Bind each generated operation panel to a verified source, one before/after transition, continuity checks and real user acceptance. |
-
 | [70 — Claim-Level Evidence Admission](70-claim-level-evidence-admission.md) | Check atomic claims against authorized pinned sources, entity, time, conflict and audience before a scoped answer or hold. |
+| [71 — Independent Verification and Human Judgment](71-independent-verification-and-human-judgment.md) | Choose an independent check, expose shared assumptions and leave consequential choices with the responsible person. |
 
 **Publication boundary:** No identifiable private incident narratives, proprietary configurations, internal thresholds, sensitive sources or unrestricted execution logic. Each method requires separate domain validation before consequential use.
 

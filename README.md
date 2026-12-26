@@ -59,7 +59,7 @@ The portfolio is aligned with:
 
 ### Methods
 
-[Browse the full methods index](methods/README.md). The latest methods, 66–69, cover backend change acceptance, progressive engineering guidance and ship gates, workflow redesign, and procedural image state contracts.
+[Browse the full methods index](methods/README.md). The latest examples show how to [check the evidence behind a claim](methods/70-claim-level-evidence-admission.md) and [choose a review that can catch a different error](methods/71-independent-verification-and-human-judgment.md).
 
 - [`methods/01-operational-risk-review.md`](methods/01-operational-risk-review.md)
 - [`methods/02-third-party-risk-intake.md`](methods/02-third-party-risk-intake.md)
