@@ -58,7 +58,7 @@ This directory contains employer-readable, public-safe work methods. These are *
 | [53 — Which Signal Changed the Decision?](53-testing-the-deciding-signal.md) | Use four envelopes to distinguish a response to destination labels from a response to paper colour. |
 | [54 — When Matching Totals Hide Mistakes](54-when-matching-totals-hide-mistakes.md) | Match quantities to original requests and test whether the comparison catches a swap. |
 | [55 — Specification–Proof–Reality Chain Gate](55-specification-proof-reality-chain-gate.md) | Separate human intent, formal specification, checked implementation and observed reality; carry proof scope, trusted-base gaps and revocation through handoff. |
-| [56 — Zhuangzi-Inspired Structural Constraints for AI Reasoning](56-zhuangzi-bridge-structural-constraints.md) | Keep frame, label, state, unknowns, action authority and protective counter-tensions explicit in reviewable reasoning records. |
+| [56 — Zhuangzi-Inspired Structural Constraints for AI Reasoning](56-zhuangzi-bridge-structural-constraints.md) | Keep frame, referent, unknowns and counter-tensions explicit; Stage 2 admits only human review or rejects, never executes. |
 | [57 — Portable Plain-Text Recovery Capsule](57-portable-plain-text-recovery-capsule.md) | Preserve project rules, lifecycle states and recovery traces in a screened UTF-8 capsule with hash-verified private archives. |
 
 | [58 — Assurance Boundary and Operational Liveness](58-rattle-assurance-boundary-and-liveness.md) | Downgrade assurance at unmodeled boundaries; separate source observations, impact, benchmarks and intent. |
