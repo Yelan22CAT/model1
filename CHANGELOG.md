@@ -1,3 +1,8 @@
+# 2026-12-26 — Zhuangzi Stage 2 archival supplement
+
+- Added the previously Library-only, method-level Zhuangzi Stage 2 audit boundary to public Method 56: a complete review packet can only be admitted for human review or rejected. It cannot execute.
+- Preserved the exact private source, scoped historical version-bridge record, candidate Bridge delta/test and eight-method Bridge acceptance receipt privately; appended an unshared Drive backup. Local test results do not lift Stage 3, training or production holds.
+
 # 2026-12-26 — Methods 66–68 and private/Drive synchronization
 
 - Published three screened projections from earlier method-level Full-Push records: backend change and release acceptance, Kent C. Dodds-inspired progressive guidance and ship gate, and Fiona Fung-inspired workflow bottleneck review.

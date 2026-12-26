@@ -61,6 +61,14 @@ A method record can organize reasoning. It cannot grant itself real-world author
 5. Run counterexamples and migration checks.
 6. Leave consequential action to an independently authorized gate and human final judgment.
 
+## Stage 2 — bounded operational review
+
+A later method-level Full-Push specifies a non-executing audit record. A review packet names the goal, frame, referent, known/inferred/unknown evidence, context, constraints, candidate action, authorization and safety state, rollback, reality acceptance, active structural checks and tensions, and the human final decision. Missing evidence or authorization stays visible.
+
+The audit has only two outcomes: `ADMIT_FOR_HUMAN_REVIEW` and `REJECT`. Admission permits human review; it is never `EXECUTE`. If a consequential packet lacks an identified referent, independent acceptance, a credible recovery path or a safety gate, the local rule rejects it. All method projections keep `MAY_ACT = false`.
+
+Recorded local baseline and Stage 2 tests passed in their defined cases, including negative and ablation checks. Those results do not establish field performance, scholarly interpretation, security certification or production admission. The private Python reference implementation and Bridge 0.2 records remain engineering candidates. The existing forged-witness blocker and training/production holds remain active.
+
 ## What this method does not establish
 
 - no whole-book ingestion claim;
