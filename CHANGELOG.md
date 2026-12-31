@@ -1,3 +1,7 @@
+# 2026-12-31 — What Would Lift the Hold?
+
+- Published a [research note](research/pre-stop-handoffs-v1.0.md) with a [PDF](research/pre-stop-handoffs-v1.0.pdf) and [citation](research/pre-stop-handoffs-v1.0.bib). A synthetic example tests which facts a handoff must retain for the next review. The protocol and execution permissions are unchanged.
+
 # 2026-12-26 — Human-readable decisions and resource efficiency (Method 72)
 
 - Published [four design principles](methods/72-human-readable-decisions-and-resource-efficiency.md) for preserving meaning and human control while evaluating resource use.

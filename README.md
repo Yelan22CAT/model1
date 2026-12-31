@@ -6,7 +6,15 @@
 Model 1 v1.0 is a human-controlled judgment and stop-loss framework for source discipline, operational-risk review, uncertainty handling, reversible action design, temporal validity, and accountable AI-assisted workflows.
 
 **Public release date:** 2026-06-01  
-**Last public update:** 2026-12-26
+**Last public update:** 2026-12-31
+
+## Research note
+
+**[What Would Lift the Hold?](research/pre-stop-handoffs-v1.0.md)** · [Three-page PDF](research/pre-stop-handoffs-v1.0.pdf) · [BibTeX](research/pre-stop-handoffs-v1.0.bib)
+
+Two reports are on hold. The same verification arrives for each. Why is only one ready for a human decision? This paired example shows how to test whether a summary preserves the reason for waiting. The note includes a short proof and a reproducible Python check.
+
+Suggested citation — Yelan22CAT (2026). *What Would Lift the Hold? A paired test of Pre-Stop in AI-assisted decision handoffs.* Model 1 research note, version 1.0, 31 December. Independent publication, not peer reviewed.
 
 ## Employer-facing summary
 
