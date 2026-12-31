@@ -37,6 +37,10 @@ Free Run → Shadow → Preempt
 
 and shifted the control objective from local-step perfection toward **trajectory recoverability**, with Human Final expressed as **human authority at consequential boundaries** rather than mandatory human approval of every step.
 
+### 2026-12-31 — Pre-Stop handoffs, research note 1.0
+
+[What Would Lift the Hold?](research/pre-stop-handoffs-v1.0.md) applies paired comparisons to a first-person publication decision. It cites dated versions of the public core and Methods 04 and 53. Its 14-of-16 bound concerns a fixed synthetic checklist with a restricted input. The note discloses the use of ChatGPT and makes no claim about field performance or priority for the mathematical technique.
+
 ## Contribution boundary
 
 This repository claims authorship of its specific written formulations, diagrams, method decomposition, version history and integration choices as recorded by dated artifacts.
