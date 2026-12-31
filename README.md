@@ -14,7 +14,7 @@ Model 1 v1.0 is a human-controlled judgment and stop-loss framework for source d
 
 Two reports are on hold. The same verification arrives for each. Why is only one ready for a human decision? This paired example shows how to test whether a summary preserves the reason for waiting. The note includes a short proof and a reproducible Python check.
 
-Suggested citation — Yelan22CAT (2026). *What Would Lift the Hold? A paired test of Pre-Stop in AI-assisted decision handoffs.* Model 1 research note, version 1.0, 31 December. Independent publication, not peer reviewed.
+Suggested citation — Yelan22CAT (2026). *What Would Lift the Hold? A paired test of Pre-Stop in AI-assisted decision handoffs.* Model 1 research note, version 1.0, 31 December. Independent publication, not peer reviewed. [DOI 10.5281/zenodo.25831386](https://doi.org/10.5281/zenodo.25831386)
 
 ## Employer-facing summary
 

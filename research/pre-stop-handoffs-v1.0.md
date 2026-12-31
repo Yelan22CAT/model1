@@ -5,6 +5,8 @@
 **Yelan22CAT** · Model 1 · Research note · Version 1.0 · 31 December 2026  
 Independent research note · Not peer reviewed
 
+[DOI 10.5281/zenodo.25831386](https://doi.org/10.5281/zenodo.25831386) · [PDF](pre-stop-handoffs-v1.0.pdf) · [BibTeX](pre-stop-handoffs-v1.0.bib)
+
 ## Abstract
 
 Two handoffs both say “Hold.” Both receive the same verification record. In one case the report is ready for its owner’s decision. In the other, clearance for public circulation is still missing. The pair tests what a handoff must preserve. In a synthetic checklist with two independent requirements, a summary containing only the current verdict can support at most 14 correct reassessments out of 16 equally weighted cases. The best such rule misses both opportunities to lift a hold when one new record settles the last open question. The bound applies to this checklist under the stated information constraints. No AI system was evaluated.

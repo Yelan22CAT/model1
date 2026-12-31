@@ -41,6 +41,8 @@ and shifted the control objective from local-step perfection toward **trajectory
 
 [What Would Lift the Hold?](research/pre-stop-handoffs-v1.0.md) applies paired comparisons to a first-person publication decision. It cites dated versions of the public core and Methods 04 and 53. Its 14-of-16 bound concerns a fixed synthetic checklist with a restricted input. The note discloses the use of ChatGPT and makes no claim about field performance or priority for the mathematical technique.
 
+The [Zenodo archive for version 1.0](https://doi.org/10.5281/zenodo.25831386) contains the same PDF as [the original publication](https://github.com/Yelan22CAT/model1/blob/58f3a8429aad9ec9a63776f16da8e34790d66a66/research/pre-stop-handoffs-v1.0.pdf). Cite that version for the result above. The [all-versions DOI](https://doi.org/10.5281/zenodo.25831385) points to the latest release of the note.
+
 ## Contribution boundary
 
 This repository claims authorship of its specific written formulations, diagrams, method decomposition, version history and integration choices as recorded by dated artifacts.
