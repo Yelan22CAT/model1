@@ -8,6 +8,14 @@ Model 1 v1.0 is a human-controlled judgment and stop-loss framework for source d
 **Public release date:** 2026-06-01  
 **Last public update:** 2027-01-01
 
+## Bridge-0
+
+**[Human–AI Bridge Language](https://github.com/Yelan22CAT/model1/tree/846852fcb84554a7fa6c80c7ea52e0d81c9a3533/experiments/human-ai-bridge-language)** · Original research by [Yelan22CAT](https://github.com/Yelan22CAT/model1/commit/78bb593659d63b9e30cc7f71933e611cef9edbbd) · **Experimental**
+
+Bridge-0 gives people and AI a shared notation for evidence, uncertainty and permissions. In the [`.bridge` example](https://github.com/Yelan22CAT/model1/blob/846852fcb84554a7fa6c80c7ea52e0d81c9a3533/experiments/human-ai-bridge-language/demo_v0.2.bridge), an agent can prepare a change. Releasing it requires full validation and approval from the human owner.
+
+[Language specification (v1.0-rc1)](https://github.com/Yelan22CAT/model1/blob/846852fcb84554a7fa6c80c7ea52e0d81c9a3533/experiments/human-ai-bridge-language/SPEC_v1.0-rc1.md) · [Prototype source](https://github.com/Yelan22CAT/model1/tree/846852fcb84554a7fa6c80c7ea52e0d81c9a3533/experiments/human-ai-bridge-language/prototype) · [Reproduction kit](https://github.com/Yelan22CAT/model1/tree/846852fcb84554a7fa6c80c7ea52e0d81c9a3533/experiments/human-ai-bridge-language/public_repro_rc1)
+
 ## Research note
 
 **[What Would Lift the Hold?](research/pre-stop-handoffs-v1.0.md)** · [Three-page PDF](research/pre-stop-handoffs-v1.0.pdf) · [BibTeX](research/pre-stop-handoffs-v1.0.bib)
