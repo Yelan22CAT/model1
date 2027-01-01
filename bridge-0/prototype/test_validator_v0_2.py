@@ -33,6 +33,30 @@ class ValidatorTests(unittest.TestCase):
         self.assertEqual(len(result["conflicts"]), 1)
         self.assertEqual(result["conflicts"][0]["rule"], "V007")
 
+    def test_conflicts_are_scoped_to_the_evidence_target(self):
+        template = (
+            "△ [C1] component.safe = true\n"
+            "△ [C2] component.ready = true\n"
+            "◆ [V1] limited_test supports [C1]\n"
+            "◆ [V2] recheck opposes [{target}]\n"
+        )
+
+        for target in ("C2", "C1"):
+            with self.subTest(target=target):
+                result = validate_document(
+                    parse_document(template.format(target=target))
+                )
+                self.assertTrue(result["valid"])
+                self.assertEqual(result["errors"], [])
+                if target == "C2":
+                    self.assertEqual(result["conflicts"], [])
+                else:
+                    self.assertEqual(len(result["conflicts"]), 1)
+                    conflict = result["conflicts"][0]
+                    self.assertEqual(conflict["rule"], "V007")
+                    self.assertEqual(conflict["target"], "C1")
+                    self.assertCountEqual(conflict["evidence_ids"], ["V1", "V2"])
+
     def test_missing_verification_target(self):
         doc = parse_document("✓ [K1] [C9] verified_by check")
         result = validate_document(doc)
