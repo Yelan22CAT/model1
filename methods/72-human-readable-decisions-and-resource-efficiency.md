@@ -15,4 +15,19 @@ Use one authoritative record for the human explanation and the machine represent
 
 If a shortcut hides a disputed assumption, loses an important condition or changes who can act, stop using it for the affected decision. Restore the readable source and recheck the result before relying on it.
 
+## A regression test for a smaller implementation
+
+Two reports are on hold. You replace two checks with a single `on_hold` flag. Every report still shows the right status. Can the next reviewer tell which report is ready when the figures are verified?
+
+| Report | What is missing now | After the same verification arrives |
+| --- | --- | --- |
+| A | Verification of the figures | The owner can review the release. |
+| B | Verification and permission to publish | Wait for permission to publish. |
+
+Both rows start with a hold. A saved flag alone cannot distinguish them. A reviewer who can retrieve the original requirements can recompute the answer. Keep those requirements or a reliable way to recover them. The owner still decides whether to publish.
+
+When reducing code, remove one redundant step at a time. Look for an existing function or a standard library feature first. Run the same cases before and after each edit. Check the decision, the reason shown to the user and what happens after the next update. If a distinction disappears, restore it and keep the example as a regression test.
+
+This example uses [the paired handoff test](../research/pre-stop-handoffs-v1.0.md). The preference for small changes and reuse draws on [Ponytail 5](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail/SKILL.md). No performance gain is assumed.
+
 Related principle · [Choose a review that can catch a different error](71-independent-verification-and-human-judgment.md).

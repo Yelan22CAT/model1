@@ -1,3 +1,7 @@
+# 2027-01-01 — Testing a simpler implementation
+
+- Extended [Method 72](methods/72-human-readable-decisions-and-resource-efficiency.md#a-regression-test-for-a-smaller-implementation) with two reports that start on hold. The same verification lets one proceed to review while the other still needs permission. The published research note and its citation are unchanged.
+
 # 2026-12-31 — What Would Lift the Hold?
 
 - Published a [research note](research/pre-stop-handoffs-v1.0.md) with a [PDF](research/pre-stop-handoffs-v1.0.pdf) and [citation](research/pre-stop-handoffs-v1.0.bib). A synthetic example tests which facts a handoff must retain for the next review. The protocol and execution permissions are unchanged.

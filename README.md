@@ -6,7 +6,7 @@
 Model 1 v1.0 is a human-controlled judgment and stop-loss framework for source discipline, operational-risk review, uncertainty handling, reversible action design, temporal validity, and accountable AI-assisted workflows.
 
 **Public release date:** 2026-06-01  
-**Last public update:** 2026-12-31
+**Last public update:** 2027-01-01
 
 ## Research note
 
@@ -67,7 +67,7 @@ The portfolio is aligned with:
 
 ### Methods
 
-[Browse the full methods index](methods/README.md). Recent methods explain how to [check the evidence behind a claim](methods/70-claim-level-evidence-admission.md), [choose a review that can catch a different error](methods/71-independent-verification-and-human-judgment.md), and [keep a decision understandable when optimizing resource use](methods/72-human-readable-decisions-and-resource-efficiency.md).
+[Browse the full methods index](methods/README.md). Recent methods explain how to [check the evidence behind a claim](methods/70-claim-level-evidence-admission.md), [choose a review that can catch a different error](methods/71-independent-verification-and-human-judgment.md), and [check what shorter code must preserve](methods/72-human-readable-decisions-and-resource-efficiency.md#a-regression-test-for-a-smaller-implementation).
 
 - [`methods/01-operational-risk-review.md`](methods/01-operational-risk-review.md)
 - [`methods/02-third-party-risk-intake.md`](methods/02-third-party-risk-intake.md)
