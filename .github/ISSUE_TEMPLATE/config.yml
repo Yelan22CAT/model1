@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Bridge Language (Bridge-0) · 人机共用语言
+    url: https://github.com/Yelan22CAT/bridge-language/issues/new?template=bridge-0.md
+    about: Report a Bridge example, parser or documentation issue in its own repository. 请到 Bridge 独立仓库反馈示例、解析器或文档问题。

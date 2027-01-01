@@ -3,8 +3,6 @@
 Updated: 2027-01-01  
 Scope: Model 1 v1.0 / first-person human-controlled judgment guardrail only
 
-AI 可以准备修改，谁能批准发布？[Bridge Language（Bridge-0）](bridge-0/) 用一段可以运行的示例，展示人和 AI 如何写清权限和验证条件。
-
 ## 这是什么
 
 Model 1 v1.0 是一个最小判断与止损护栏。
@@ -225,3 +223,7 @@ Final Gate 至少检查：
 Model 1 不替你选择，不替你承担后果，也不用于控制别人。
 
 最终动作必须由人类自己确认。
+
+---
+
+[Bridge Language（独立项目）](https://github.com/Yelan22CAT/bridge-language)提供可运行的示例，展示怎样写清 AI 可以准备什么、谁有权批准发布。
