@@ -5,8 +5,6 @@
 
 ## 1. What this repository is
 
-This guide covers the Model 1 decision framework. For the separate language experiment, see **[Bridge Language (Bridge-0) · 人机共用语言](bridge-0/)** and its [runnable example](bridge-0/demo_v0.2.bridge). The parser checks records without executing the actions they describe.
-
 Model 1 v1.0 is a **human-controlled judgment guardrail for high-consequence AI-assisted workflows**.
 
 Its purpose is to help a human or system designer distinguish:
@@ -388,3 +386,7 @@ This adapter exists only to help coders understand the public Model 1 v1.0 judgm
 Separate fact, inference, and unknown; express evidence direction;
 check boundary and reversibility; then stop for human judgment before consequential execution.
 ```
+
+---
+
+For the separate [Bridge Language project](https://github.com/Yelan22CAT/bridge-language), see its [example](https://github.com/Yelan22CAT/bridge-language/blob/main/demo_v0.2.bridge) and [contribution guide](https://github.com/Yelan22CAT/bridge-language/blob/main/CONTRIBUTING.md).

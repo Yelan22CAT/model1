@@ -1,18 +1,12 @@
-# Contributing · 参与贡献
+# Contributing to Model 1 v1.0 · 参与 Model 1
 
-## Bridge Language (Bridge-0)
+We welcome suggestions that clarify the public Model 1 documentation. Please review the [Model 1 terms](COPYRIGHT_AND_LICENSE.md) and the scope below.
 
-**[Bridge-0 contribution guide · 参与开发](bridge-0/CONTRIBUTING.md)** · [First tasks · 新手任务](https://github.com/Yelan22CAT/model1/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20Bridge-0%20in%3Atitle)
+欢迎帮助改进 Model 1 的公开文档。请先阅读 [Model 1 使用条款](COPYRIGHT_AND_LICENSE.md)和下方的参与范围。
 
-We welcome counterexamples, bilingual docs, synthetic examples, regression tests and focused fixes to the public parser, renderer and validator in `bridge-0/`. Use an issue for feedback and a pull request for changes. The maintainer reviews proposals and decides what to merge.
+For Bridge Language, use its [contribution guide](https://github.com/Yelan22CAT/bridge-language/blob/main/CONTRIBUTING.md) and [license](https://github.com/Yelan22CAT/bridge-language/blob/main/LICENSE).
 
-欢迎提交反例、双语文档、虚构示例和回归测试，也欢迎修复 `bridge-0/` 下公开的解析器、渲染器和校验器。反馈问题用 Issue，改动文件用 PR，由维护者审查并决定是否合并。
-
-## Model 1 v1.0
-
-The following sections apply to Model 1 outside `bridge-0/`. The separate [Bridge-0 license](bridge-0/LICENSE) and [Model 1 terms](COPYRIGHT_AND_LICENSE.md) remain unchanged.
-
-以下各节适用于 `bridge-0/` 以外的 Model 1 内容。两部分原有许可条款保持不变。
+参与 Bridge 语言开发请前往[独立仓库](https://github.com/Yelan22CAT/bridge-language)。保留在此的旧版示例仍按[原许可](bridge-0/LICENSE)使用。
 
 ## 1. Purpose
 

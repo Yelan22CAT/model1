@@ -1,16 +1,10 @@
 # Model 1 v1.0 — Human-Controlled Judgment Guardrails
 
-## Bridge-0
+Before you act, check what the evidence supports, what could go wrong and whether you can reverse the decision. A person makes the final call.
 
-**[Bridge Language · 人机共用语言](bridge-0/)** · Experimental / 实验中 · Author / 作者 [Yelan22CAT](https://github.com/Yelan22CAT/model1/commit/78bb593659d63b9e30cc7f71933e611cef9edbbd)
+Model 1 帮你在行动前核对证据、评估风险，判断能否撤回、何时需要暂停。最终决定由人作出。
 
-Bridge-0 gives people and AI a shared notation for evidence, uncertainty and permissions. In the example, an AI can prepare a change. Release requires full validation and human approval.
-
-Bridge-0 让人和 AI 用同一套符号写清证据支持什么、还有哪些疑问、谁有权批准。比如，AI 可以准备修改，发布前仍需全面验证和负责人批准。
-
-**[Start here · 从这里开始](bridge-0/)** · [Example · 看示例](bridge-0/demo_v0.2.bridge) · [Parser · 解析器](bridge-0/prototype/parser_v0_2.py) · [Spec · 规范](bridge-0/SPEC_v1.0-rc1.md)
-
-**[Contribute · 参与开发](bridge-0/CONTRIBUTING.md)** · [First tasks · 新手任务](https://github.com/Yelan22CAT/model1/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20Bridge-0%20in%3Atitle) · [Share a counterexample · 提交反例](https://github.com/Yelan22CAT/model1/issues/23)
+**[中文入门](INTRO_CN.md) · [English guide](INTRO_EN.md) · [For developers · 开发者指南](README_FOR_CODERS.md)**
 
 ## Model 1
 
@@ -29,6 +23,12 @@ Model 1 v1.0 is a human-controlled judgment and stop-loss framework for source d
 Two reports are on hold. The same verification arrives for each. Why is only one ready for a human decision? This paired example shows how to test whether a summary preserves the reason for waiting. The note includes a short proof and a reproducible Python check.
 
 Suggested citation — Yelan22CAT (2026). *What Would Lift the Hold? A paired test of Pre-Stop in AI-assisted decision handoffs.* Model 1 research note, version 1.0, 31 December. Independent publication, not peer reviewed. [DOI 10.5281/zenodo.25831386](https://doi.org/10.5281/zenodo.25831386)
+
+## Bridge-0
+
+**[Bridge Language · 人机共用语言](https://github.com/Yelan22CAT/bridge-language)** is a separate project with its own examples, checker and [contribution guide](https://github.com/Yelan22CAT/bridge-language/blob/main/CONTRIBUTING.md).
+
+Bridge 已独立建库。请到新仓库运行示例、[反馈问题](https://github.com/Yelan22CAT/bridge-language/issues)或提交代码。
 
 ## Employer-facing summary
 

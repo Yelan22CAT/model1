@@ -3,8 +3,6 @@
 Updated: 2027-01-01  
 Scope: Model 1 v1.0 / first-person human-controlled judgment guardrail only
 
-[Bridge Language (Bridge-0)](bridge-0/) shows how to record what an AI can prepare and who can approve a release. The example includes a runnable parser.
-
 ## What this is
 
 Model 1 v1.0 is a minimal judgment and stop-loss guardrail.
@@ -225,3 +223,7 @@ This tutorial exposes only the minimal public judgment interface. It does not pu
 Model 1 does not choose for you, carry the consequence for you, or control other people.
 
 Final action must remain human-controlled.
+
+---
+
+The separate [Bridge Language project](https://github.com/Yelan22CAT/bridge-language) includes a runnable example of how to record what AI can prepare and who can approve a release.
