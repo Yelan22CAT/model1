@@ -5,9 +5,7 @@
 
 ## 1. What this repository is
 
-This repository is **not** a normal software package.
-
-There is no runtime, SDK, service, API, package-manager install, CLI command, or production-ready implementation.
+This guide covers the Model 1 decision framework. For the separate language experiment, see **[Bridge Language (Bridge-0) · 人机共用语言](bridge-0/)** and its [runnable example](bridge-0/demo_v0.2.bridge). The parser checks records without executing the actions they describe.
 
 Model 1 v1.0 is a **human-controlled judgment guardrail for high-consequence AI-assisted workflows**.
 

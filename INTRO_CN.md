@@ -1,7 +1,9 @@
 # Model 1 入门教程｜中文
 
-Updated: 2026-07-28  
+Updated: 2027-01-01  
 Scope: Model 1 v1.0 / first-person human-controlled judgment guardrail only
+
+AI 可以准备修改，谁能批准发布？[Bridge Language（Bridge-0）](bridge-0/) 用一段可以运行的示例，展示人和 AI 如何写清权限和验证条件。
 
 ## 这是什么
 
