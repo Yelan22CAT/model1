@@ -33,6 +33,22 @@ class ValidatorTests(unittest.TestCase):
         self.assertEqual(len(result["conflicts"]), 1)
         self.assertEqual(result["conflicts"][0]["rule"], "V007")
 
+    def test_support_and_opposition_across_different_claims_is_not_a_conflict(self):
+        base = (
+            "△ [C1] component.safe = true\n"
+            "△ [C2] component.ready = true\n"
+            "◆ [V1] limited_test supports [C1]\n"
+        )
+        other_claim = validate_document(parse_document(base + "◆ [V2] recheck opposes [C2]\n"))
+        self.assertTrue(other_claim["valid"])
+        self.assertEqual(other_claim["conflicts"], [])
+
+        same_claim = validate_document(parse_document(base + "◆ [V2] recheck opposes [C1]\n"))
+        self.assertTrue(same_claim["valid"])
+        self.assertEqual(len(same_claim["conflicts"]), 1)
+        self.assertEqual(same_claim["conflicts"][0]["rule"], "V007")
+        self.assertEqual(same_claim["conflicts"][0]["target"], "C1")
+
     def test_missing_verification_target(self):
         doc = parse_document("✓ [K1] [C9] verified_by check")
         result = validate_document(doc)
