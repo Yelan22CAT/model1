@@ -1,7 +1,18 @@
-# Contributing — Public-Safe Feedback Boundaries
+# Contributing · 参与贡献
 
-> This repository accepts limited public-safe documentation feedback.  
-> Contribution does not create ownership, control, or entitlement over Model 1 v1.0.
+## Bridge Language (Bridge-0)
+
+**[Bridge-0 contribution guide · 参与开发](bridge-0/CONTRIBUTING.md)** · [First tasks · 新手任务](https://github.com/Yelan22CAT/model1/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20Bridge-0%20in%3Atitle)
+
+We welcome counterexamples, bilingual docs, synthetic examples, regression tests and focused fixes to the public parser, renderer and validator in `bridge-0/`. Use an issue for feedback and a pull request for changes. The maintainer reviews proposals and decides what to merge.
+
+欢迎提交反例、双语文档、虚构示例和回归测试，也欢迎修复 `bridge-0/` 下公开的解析器、渲染器和校验器。反馈问题用 Issue，改动文件用 PR，由维护者审查并决定是否合并。
+
+## Model 1 v1.0
+
+The following sections apply to Model 1 outside `bridge-0/`. The separate [Bridge-0 license](bridge-0/LICENSE) and [Model 1 terms](COPYRIGHT_AND_LICENSE.md) remain unchanged.
+
+以下各节适用于 `bridge-0/` 以外的 Model 1 内容。两部分原有许可条款保持不变。
 
 ## 1. Purpose
 
@@ -9,7 +20,7 @@ This file defines how outside readers may offer feedback without expanding or we
 
 Model 1 v1.0 is a narrow first-person stop-loss guardrail protocol. It is not an open-ended community framework, governance platform, therapeutic method, agent system, or compliance product.
 
-Public contribution is limited to documentation clarity and public-safe interface improvement.
+Contributions to Model 1 are limited to documentation clarity and public-safe interface improvement.
 
 ## 2. Core rule
 
@@ -77,7 +88,7 @@ Pull requests should be used for:
 - methodology or teaching-material additions
 - any change that may alter public interpretation of Model 1 v1.0
 
-External contributions must use pull requests.
+External changes to files must use pull requests. Feedback can go in an issue.
 
 A pull request is not merely a coding convention. In this repository, it is a public review gate:
 

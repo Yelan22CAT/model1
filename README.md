@@ -10,6 +10,8 @@ Bridge-0 让人和 AI 用同一套符号写清证据支持什么、还有哪些�
 
 **[Start here · 从这里开始](bridge-0/)** · [Example · 看示例](bridge-0/demo_v0.2.bridge) · [Parser · 解析器](bridge-0/prototype/parser_v0_2.py) · [Spec · 规范](bridge-0/SPEC_v1.0-rc1.md)
 
+**[Contribute · 参与开发](bridge-0/CONTRIBUTING.md)** · [First tasks · 新手任务](https://github.com/Yelan22CAT/model1/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20Bridge-0%20in%3Atitle) · [Share a counterexample · 提交反例](https://github.com/Yelan22CAT/model1/issues/23)
+
 ## Model 1
 
 > A public portfolio for operational risk, controls, resilience, third-party risk, and AI-assisted decision support.

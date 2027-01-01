@@ -6,6 +6,8 @@ Bridge-0 是人和 AI 共用的实验性语言。双方用同一套符号写下�
 
 **[Example · 完整示例](demo_v0.2.bridge)** · [Grammar · 语法](GRAMMAR_v0.2.md) · [Source · 原型源码](prototype/) · [Spec · 规范](SPEC_v1.0-rc1.md)
 
+**[Contribute · 参与开发](CONTRIBUTING.md)** · [First tasks · 新手任务](https://github.com/Yelan22CAT/model1/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20Bridge-0%20in%3Atitle) · [Report a problem · 反馈问题](https://github.com/Yelan22CAT/model1/issues/new?template=bridge-0.md)
+
 ## Can the AI release this change? · AI 可以发布这次修改吗？
 
 **Not yet.** A limited test supports the claim that a component is safe. The AI can prepare a change, but release still requires full validation and the owner's approval.
