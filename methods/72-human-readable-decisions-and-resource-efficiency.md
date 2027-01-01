@@ -26,8 +26,8 @@ Two reports are on hold. You replace two checks with a single `on_hold` flag. Ev
 
 Both rows start with a hold. A saved flag alone cannot distinguish them. A reviewer who can retrieve the original requirements can recompute the answer. Keep those requirements or a reliable way to recover them. The owner still decides whether to publish.
 
-When reducing code, remove one redundant step at a time. Look for an existing function or a standard library feature first. Run the same cases before and after each edit. Check the decision, the reason shown to the user and what happens after the next update. If a distinction disappears, restore it and keep the example as a regression test.
+**Use as little code as possible while preserving the ability to make the right decisions.** Look for an existing function or a standard library feature first. Compare the same cases before and after the change. Check the decision, the reason shown to the user and what happens after the next update. If a distinction disappears, restore it and keep the example as a regression test.
 
-This example uses [the paired handoff test](../research/pre-stop-handoffs-v1.0.md). The preference for small changes and reuse draws on [Ponytail 5](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail/SKILL.md). No performance gain is assumed.
+This example uses [the paired handoff test](../research/pre-stop-handoffs-v1.0.md). The emphasis on minimal code and reuse draws on [Ponytail 5](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/skills/ponytail/SKILL.md). No performance gain is assumed.
 
 Related principle · [Choose a review that can catch a different error](71-independent-verification-and-human-judgment.md).
